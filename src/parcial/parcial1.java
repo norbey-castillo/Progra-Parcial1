@@ -24,10 +24,40 @@ public class parcial1 {
 	}
 	
 				//PROGRAMA 2
+	public static void Programa2() {
+		try {
+			final int NotasCantidad = 5;
+			float promedio = 0;
+			int suma = 0;
+			
+			System.out.println("Por favor, ingrese nota 1: ");
+			int nota1 = sc.nextInt();
+			
+			System.out.println("Por favor, ingrese notas 2: ");
+			int nota2 = sc.nextInt();
+			
+			System.out.println("Por favor, ingrese notas 3: ");
+			int nota3 = sc.nextInt();
+			
+			System.out.println("Por favor, ingrese notas 4: ");
+			int nota4 = sc.nextInt();
+			
+			System.out.println("Por favor, ingrese notas 5: ");
+			int nota5 = sc.nextInt();
+			
+			suma = (nota1+nota2+nota3+nota4+nota5);
+			promedio = suma / NotasCantidad;
+			
+			System.out.println("El promedio de las notas es: "+promedio);
+			
 	
+		}catch(InputMismatchException e) {
+			System.out.print("El valor ingresado es Invalido. ");
+		}
+	}
 	
 	public static void main(String[] args) {
-		Programa1();
+		Programa2();
 	}
 
 }
