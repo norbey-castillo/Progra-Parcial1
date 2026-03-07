@@ -56,8 +56,29 @@ public class parcial1 {
 		}
 	}
 	
+				//PROGRAMA 3
+	public static void Programa3() {
+		try {
+			
+			String nombre;
+			String apellido;
+			
+			System.out.println("\tBIENVENIDO AL REGISTRO DE USUARIO! \n");
+			System.out.print("Ingrese su Nombre 'Ejemplo: Norbey': ");
+			nombre = sc.nextLine().toLowerCase();
+			System.out.print("Ingrese su apellido 'Ejemplo: Castillo': ");
+			apellido = sc.nextLine().toLowerCase();
+			
+			System.out.println("\nBienvenido "+nombre+" "+apellido+". Tu correo es:");
+			System.out.print(nombre+apellido+"@umg.edu.gt");
+			
+		}catch(InputMismatchException e) {
+			System.out.println("El valor ingresado es invalido. ");
+		}
+	}
+	
 	public static void main(String[] args) {
-		Programa2();
+		Programa3();
 	}
 
 }
